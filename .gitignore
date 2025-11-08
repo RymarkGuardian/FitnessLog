@@ -1,0 +1,16 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.vscode/
+ECHO is on.
+# Build Folders
+bin/
+obj/
+ECHO is on.
+# Logs
+*.log
+ECHO is on.
+# OS Files
+Thumbs.db
+.DS_Store
