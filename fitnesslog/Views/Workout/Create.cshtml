@@ -1,0 +1,34 @@
+﻿@model FitnessLog.Models.Workout
+
+@{
+    ViewData["Title"] = "Add Workout";
+}
+
+<div class="card shadow-sm p-4 mx-auto" style="max-width: 500px;">
+    <h2 class="text-center mb-4">Add Workout</h2>
+
+    <form asp-action="Create">
+        <div class="mb-3">
+            <label asp-for="ExerciseName" class="form-label"></label>
+            <input asp-for="ExerciseName" class="form-control" />
+            <span asp-validation-for="ExerciseName" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Reps" class="form-label"></label>
+            <input asp-for="Reps" class="form-control" />
+            <span asp-validation-for="Reps" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="DurationMinutes" class="form-label">Duration (minutes)</label>
+            <input asp-for="DurationMinutes" class="form-control" />
+            <span asp-validation-for="DurationMinutes" class="text-danger"></span>
+        </div>
+
+        <div class="text-center">
+            <button type="submit" class="btn btn-primary px-4">Save</button>
+            <a asp-action="Index" class="btn btn-secondary px-4 ms-2">Cancel</a>
+        </div>
+    </form>
+</div>
